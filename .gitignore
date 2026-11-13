@@ -22,3 +22,7 @@ Thumbs.db
 
 # local tooling
 .claude/
+
+# local media previews (hosted via GitHub User Assets CDN)
+preview.png
+
