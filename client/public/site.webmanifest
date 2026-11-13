@@ -1,0 +1,22 @@
+{
+  "name": "CareSlot",
+  "short_name": "CareSlot",
+  "description": "Find a doctor, compare clinic fees and availability, and book a visit at a time that works for you.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F5F4EF",
+  "theme_color": "#F5F4EF",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
